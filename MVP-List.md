@@ -1,6 +1,6 @@
 # MVP List
 
-Ewetube is a YouTube clone that is specifically catered to Ovis aficionado. User can watch, like, dislike, comment on any videos on this site.
+Ewetube is a YouTube clone that is specifically catered to Ovis aficionados. User can watch, like, dislike, comment on any videos on this site.
 
 ## 1. Hosting on Heroku (09/20/21)
 
