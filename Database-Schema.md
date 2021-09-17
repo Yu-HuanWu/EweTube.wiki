@@ -20,12 +20,42 @@
 | **column name** | **data type** | **details**                               |
 |-----------------|---------------|-------------------------------------------|
 | `id`            | integer       | null: false, primary key                  |
-| `user_id`       | string        | null: false, indexed, unique, foreign key |
-| `video_id`      | string        | null: false, indexed, unique, foreign key |
+| `title`         | string        | null: false                               |
+| `description`   | string        | null: false                               |
+| `length`        | integer       | null: false                               |
+| `user_id`       | integer       | null: false, indexed, unique, foreign key |
+| `created_at`    | datetime      | null: false                               |
+| `updated_at`    | datetime      | null: false                               |
+
+* `user_id` belongs to `users`
+
+***
+
+## `comments`
+
+| **column name** | **data type** | **details**                               |
+|-----------------|---------------|-------------------------------------------|
+| `id`            | integer       | null: false, primary key                  |
+| `user_id`       | integer       | null: false, indexed, unique, foreign key |
+| `video_id`      | integer       | null: false, indexed, unique, foreign key |
+| `body`          | string        | null: false                               |
+| `created_at`    | datetime      | null: false                               |
+| `updated_at`    | datetime      | null: false                               |
+
+* `user_id` belongs to `users`
+* `video_id` belongs to `videos
+
+***
+
+## `likes`/ `dislikes`
+
+| **column name** | **data type** | **details**                               |
+|-----------------|---------------|-------------------------------------------|
+| `id`            | integer       | null: false, primary key                  |
+| `user_id`       | integer       | null: false, indexed, unique, foreign key |
+| `video_id`      | integer       | null: false, indexed, unique, foreign key |
 | `created_at`    | datetime      | null: false                               |
 | `updated_at`    | datetime      | null: false                               |
 
 * `user_id` belongs to `users`
 * `video_id` belongs to `videos`
-
-***
