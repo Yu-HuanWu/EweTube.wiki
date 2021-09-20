@@ -1,29 +1,29 @@
 ```js
 {
-  entities: {
-    users: {
+    entities: {
+        users: {
+
+        },
+        videos: {
+
+        },
+        comments: {
+
+        },
+        likes: {
+
+        }
+    },
+    session: {
+        currentUser: 2
+    },
+    ui: {
 
     },
-    videos: {
-
-    },
-    comments: {
-
-    },
-    likes: {
-
+    errors: {
+        userErrors: [],
+        sessionErrors: [],
+        postErrors: []
     }
-  },
-  session: {
-    currentUser: 2
-  },
-  ui: {
-
-  },
-  errors: {
-    userErrors: [],
-    sessionErrors: [],
-    postErrors: []
-  }
 }
 ```
