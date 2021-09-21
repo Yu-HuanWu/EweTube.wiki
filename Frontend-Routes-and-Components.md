@@ -1,1 +1,8 @@
-Frontend Routes and Components
+### Frontend Routes
+
+* /
+    * VideoIndex
+
+***
+
+### Components
