@@ -18,6 +18,3 @@
     * `CommentIndex`
         * `CommentIndexItem`
 
-***
-
-### Components
