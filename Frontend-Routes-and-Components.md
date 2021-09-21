@@ -1,7 +1,7 @@
 ### Frontend Routes
 
-* /
-    * VideoIndex
+* `/`
+    * `VideoIndex`
 
 ***
 
