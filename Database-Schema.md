@@ -12,6 +12,7 @@
 | `updated_at`      | datetime      | null: false                  |
 
 * `users` have many `videos` and `comments`
+* Index on `username` and `session_token`
 
 ***
 
@@ -28,6 +29,7 @@
 | `updated_at`    | datetime      | null: false                               |
 
 * `user_id` belongs to `users`
+* Index on `user_id`
 
 ***
 
@@ -42,8 +44,9 @@
 | `created_at`    | datetime      | null: false                               |
 | `updated_at`    | datetime      | null: false                               |
 
-* `user_id` belongs to `users`
-* `video_id` belongs to `videos
+* `user_id` references `users`
+* `video_id` references `videos`
+* Index on `user_id` and `video_id`
 
 ***
 
@@ -57,5 +60,6 @@
 | `created_at`    | datetime      | null: false                               |
 | `updated_at`    | datetime      | null: false                               |
 
-* `user_id` belongs to `users`
-* `video_id` belongs to `videos`
+* `user_id` references `users`
+* `video_id` references `videos`
+* Index on `user_id` and `video_id`
