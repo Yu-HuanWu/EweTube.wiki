@@ -1,6 +1,6 @@
 ### Frontend Routes
 
-* `/` ( same as `feed` ?)
+* `/` 
     * `VideoIndex`
         * `VideoIndexItem`
 * `/login`
