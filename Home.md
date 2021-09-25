@@ -1,4 +1,4 @@
-Welcome to the EweTube wiki!
+Welcome to the [EweTube](https://ewetube.herokuapp.com/) wiki!
 
 + [MVP List](https://github.com/Yu-HuanWu/EweTube/wiki/MVP-List)
 + [Database Schema](https://github.com/Yu-HuanWu/EweTube/wiki/Database-Schema)
